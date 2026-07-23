@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>영역 및 시멘틱 태그</title>
+</head>
+<body>
+    <!-- 
+    시멘틱 태그
+        - 태그 자체에 의미를 담은 태그
+        - 검색엔진 최적화와 화면을 읽어주는 스크린 리더를 위해 정확히 구분해서 사용해야함-->
+
+    <header>
+        <h1>웹 페이지 실습</h1>
+        <p>검은 콘솔창을 벗어나 웹페이지를 만들어보자</p>
+    </header>
+<!-- nav 태그 : 메뉴나 다른 페이지로 이동하는 링크들을 모아두는 영역-->
+    <nav>
+        <span>[홈]</span>
+        <span>[학습]</span>
+        <span>[학생]</span>
+
+
+    </nav>
+    <!-- main 태그 : 웹페이지의 가장 핵심적인 본문 내용이 포함되는 영역
+                        (페이지당 1개만 사용하는것 권장)-->
+    <main>
+        <section>
+        <h2>우리반 친구들</h2>
+        <p>우리반의 동료들을 표 구조로 표현해보기</p>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>이름</th>
+                    <th>나이</th>
+                    <th>취미</th>
+                </tr>
+            </thead>
+            <tbody>
+               <tr>
+                <td>조빌립</td>
+                <td>25</td>
+                <td>운동</td>
+                </tr>
+                <tr>
+                <td>임수진</td>
+                <td>20</td>
+                <td>놀기</td>
+                </tr>
+                
+            </tbody>
+            <tfoot>
+                    <tr>
+                        <td colspan="3">총인원 2명</td>
+                    </tr>
+            </tfoot>
+        </table>
+ 
+        
+        
+        
+        </section>
+        <section>
+            <h2>일반 영역 태그 비교(div vs span)</h2>
+            <p>태그 자체에는 의미가 없지만,구역을 나누거나 자바스크립트로 제어할때 많이 사용됨</p>
+
+            <h3>div(블록 단위영역)</h3>
+            <p>가로 너비를 끝까지 차지하여 강제 줄바꿈 처리</p>
+            <div>첫번째 div영역... 한 줄을 통쨰로 차지</div>
+            <div>두번째 div영역 ... 자동으로 줄바꿈 처리됨</div>
+
+            <br>
+
+            <h3>span(인라인 단위영역)</h3>
+            <p>컨텐츠(내용)크기만큼만 차지하여 줄바꿈이없음</p>
+            <span>첫번째 span영역</span>
+            <span>두번째 span영역(줄바꿈 x)</span>
+
+        </section> 
+    </main>
+    <footer>
+
+        <p>&copy; 2026 p&E 3기. all right reserved.</p>
+    </footer>
+</body>
+</html>

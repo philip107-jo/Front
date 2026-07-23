@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>버거킹 키오스크</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&family=Do+Hyeon&family=Jua&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+    
+    body{
+font-family: 'Jua', sans-serif;
+    font-size: 24px;
+        }
+        
+        .thum{
+           background-image:url('../public/burger.png');
+            background-repeat: auto;
+            width: 100%;
+            height:220px;
+            background-size:auto;
+           /* background-position:center center; */
+        }
+        ul,li{
+            list-style:none;
+        }
+       /* 메뉴 영역 */
+.kind {
+    display: grid;
+    gap: 0;
+    grid-template-columns: repeat(4, 1fr);
+    
+}
+.body{
+    background-color: #fdfdff;
+     color: #4f4f52;
+    border: 1px solid #ddd;
+    
+    text-align: center;
+    
+}
+
+.body:hover{
+    color:rgb(196, 22, 22);
+    border-bottom:7px solid rgb(196, 22, 22)
+}
+.h>span{
+           
+            width: 100%;
+            height: 60px;
+            background-color: #333;
+            color: #fff;
+            padding: 0 24px;
+
+            display: flex;
+            flex-direction: row;  /* 축 방향. 기본 값: row */
+}
+.new{
+    position:absolute;
+    top:20px;
+    left: 5px;
+background-color: rgb(196, 22, 22);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+      font-family: "Jua", sans-serif;
+  font-weight: 750;
+  font-style: normal;
+
+    
+}
+.peper{
+    position:absolute;
+    top:0;
+    right:20px;
+    background-image: url('../public/peper.png');
+    padding:11px 20px;
+    height: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+}
+.peper2{
+    position:absolute;
+    top:0;
+    right:50px;
+    background-image: url('../public/peper.png');
+    padding:11px 20px;
+    height: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+}
+main{
+    display: grid;
+    gap: 0;
+    grid-template-columns: repeat(3, 1fr);
+    /* border:1px solid #4f4f52; */
+}
+main >div{
+       background-color: #fdfdff;
+     color: #4f4f52;
+    border: 1px solid #ddd;
+    
+    text-align: center;
+}
+main p{
+    color:rgb(196, 22, 22);
+    font-weight:600;
+    text-align: center;
+    font-size:30px;
+}
+.box{
+    position:relative;
+
+}
+.golden1{
+
+    background-image: url('../public/라골든치즈렐라와퍼.png');
+    height: 220px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+
+}
+.golden2{
+     background-image: url('../public/골든치즈렐라치킨버거.png');
+    height: 220px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+
+   
+}
+.taba{
+       background-image: url('../public/타바스코더블비프.png');
+    height: 220px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+}
+.monster{
+     background-image: url('../public/타바스코몬스터.png');
+    height: 220px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+}
+
+.shrimp{
+        background-image: url('../public/타바스코슈림프.png');
+        height: 220px;
+    background-size: contain;
+    background-repeat: no-repeat;
+           background-position:center center;
+}
+footer{
+    background-color: rgb(199, 194, 194);
+
+}
+       
+        .cart{
+            left:30px;
+            display:flex;
+            position:relative;
+            width:100%
+
+        }
+           
+        .cart>div{
+            position:absolute;
+            top:30px;
+            right :100px;
+            font-size:40px;
+        }
+        
+        .zero{
+          position: absolute;
+            top: 35px;
+            left: 70px;
+
+            background-color: rgb(197, 184, 184);
+            color: #faf3f3;
+            padding: 5px 18px;
+            font-size: 15px;
+            font-weight:600;
+            border-radius: 12px;
+        }
+      .empty-cart-container {
+    display: flex;
+    justify-content: space-between; /* 양쪽 끝과 가운데로 요소를 쫙 벌려줌 */
+    align-items: center; /* 세로 기준 중앙 정렬 */
+    padding: 30px 20px 20px; /* 위 30px, 양옆/아래 20px 여백 (필요시 조절) */
+
+}
+
+/* 가운데 텍스트 스타일 */
+.empty-cart-container .last {
+    flex-grow: 1; /* 텍스트 박스가 가운데 남은 공간을 모두 차지하도록 설정 */
+    text-align: center; /* 글자를 완벽한 정중앙으로 */
+    font-size: 36px;
+    padding-top: 0; /* 기존 코드와 충돌 방지 */
+    color:rgb(146, 144, 144);
+}
+/* 화살표 아이콘 크기 조절 */
+.empty-cart-container .material-symbols-outlined {
+    font-size: 60px; /* 원하는 크기에 맞춰 이 숫자를 조절하세요 */
+    cursor: pointer; /* 마우스를 올렸을 때 클릭하는 손가락 모양으로 변경 (선택사항) */
+    color: #6c6c6e; /* 화살표 색상도 변경하고 싶다면 추가하세요 */
+}
+</style>
+
+</head>
+<body>
+    <header>
+        <div class="thum"></div>
+    </header>
+    <nav class="kind">
+   
+       
+    <article class="card">
+        <div class="body">
+            <h3>스페셜팩</h3>
+        </div>
+    </article>
+    <article class="card">
+        <div class="body">
+            <h3 >신제품(NEW)</h3>
+        </div>
+    </article>
+    <article class="card">
+        <div class="body">
+            <h3>프리미엄</h3>
+        </div>
+    </article>
+  <article class="card">
+        <div class="body">
+            <h3>와퍼&주니어</h3>
+        </div>
+        </article>
+          <article class="card">
+        <div class="body">
+            <h3>치킨&슈림프버거</h3>
+        </div>
+    </article>
+    <article class="card">
+        <div class="body">
+            <h3>올데이킹</h3>
+        </div>
+        </article>
+          <article class="card">
+        <div class="body">
+            <h3>사이드</h3>
+        </div>
+    </article>
+           <article class="card">
+        <div class="body">
+            <h3>음료&디저트</h3>
+        </div>
+</article>
+    </nav>
+
+    <main>
+        <div class="box">
+        <span class="new">new</span>
+        <div class="golden1"></div>
+        <div class="peper"></div>
+        <div class="peper2"></div>
+        <h2>골든치즈렐라와퍼</h2>
+        <p>9,500원~</p>
+        </div>
+    
+        <div class="box">
+        <span class="new">new</span>
+        <div class="golden2"></div>
+        <span class="peper"></span>
+        <h2>골든치즈렐라치킨버거</h2>
+        <p>8,500원~</p>
+        </div>  
+        
+       
+        <div class="box">
+        <div class="taba"></div>
+        <div class="peper"></div>
+        <div class="peper2"></div>
+        <h2>타바스코더블비프</h2>
+        <p>5,500원~</p>
+        </div>  
+        
+       
+        <div class="box">
+        <div class="monster"></div>
+        <div class="peper"></div>
+        <div class="peper2"></div>
+        <h2>타바스코몬스터</h2>
+        <p>6,000원~</p>
+        </div>  
+        
+             <div class="box">
+        <div class="shrimp"></div>
+        <div class="peper"></div>
+        <div class="peper2"></div>
+        <h2>타바스코슈림프</h2>
+        <p>5,000원~</p>
+        </div>  
+        <div class="box"></div>
+    </main>
+   <footer>
+       <div class="cart">
+        <span class="zero">0</span>
+        <h2>카트</h2>
+        <div>총 주문금액 0원</div>
+    </div> 
+     <div class="empty-cart-container">
+        <span class="material-symbols-outlined">arrow_circle_left</span>
+        <div class="last">카트에 담긴 상품이 없습니다.</div>
+        <span class="material-symbols-outlined">arrow_circle_right</span>
+    </div>
+    </footer>
+</body>
+</html>

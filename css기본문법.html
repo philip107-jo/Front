@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css기본문법</title>
+    <style>
+        /*전체 선택자(*): 현재 문서내의 모든 요소를 선택*/
+        *{
+            margin:0;       /*바깥쪽 여백을 0으로초기화*/
+            padding :0;     /*안쪽 여백을 0으로초기화*/
+
+        }
+        body{
+            background-color: #ada0f8;
+            font-weight: 600;
+
+        }
+        p{
+            color:#777;
+            font-size:18px;
+            line-height: 24px;
+        }
+        /*클래스 선택자:.클래스명(여러 요소에 중복으로 적용가능)*/
+        .lunch{
+            font-weight:900;
+            color:darkred;
+
+        }
+        /*아이디선택자:#아이디명(HTML 문서 내에서 단 하나만 존재해야함)*/
+        #my-feeling{
+            font-weight:900;
+            color:lightblue;
+            text-decoration:underline;
+        }
+        div {
+            /*padding: 12px;*/
+           /* padding:24px 6px;  */         /*2개 값: 위아래 24px,좌우 6px*/
+            padding: 24px 12px 50px 30px;   /* 위 24px 오른쪽 12px 아래 40px 왼쪽 30px*/
+            margin:24px;
+            border:1px solid white;
+        }
+        .box >p{
+            color:white;
+        }    
+    </style>
+    
+</head>
+<body>
+    <h1 style="color: aqua;">css기본문법</h1>
+    <h2>선택자</h2>
+    <p>
+        특정 html요소를 선택하고자 할 때 사용하는 방식<br>
+        해당요소를 선택해서 원하는 <b>스타일</b>과 <b>기능</b>을 적용시킬 수 있음
+    </p>
+    <h3>선택자 종류</h3>
+    <ul>
+        <li>전체 선택자: *</li>
+        <li>태그 선택자: 태그명</li>
+        <li>아이디 선택자: #아이디명</li>
+        <li>클래스 선택자: .클래스명</li>
+    </ul>
+    <hr>
+    <p>이 부분은 p 태그의 스타일이 적용되어있음 <br>
+        다음 단어는 클래스 속성으로 강조되어있음 <br>
+         <span class="lunch">순대국밥</span>   
+    </p>
+<p id="my-feeling">
+    오늘 나의 기분은 ... 피곤합니다
+</p>
+<hr>
+<h3>관계 선택자 테스트</h3>
+<div>
+    <p>
+        div 태그 내의 p 태그영역
+    </p>
+</div>
+<div class="box">
+    <p>
+       .box내의  p 태그영역
+    </p>
+    <div>
+        <p>
+            여기는 .box내부의 div태그내의 영역
+        </p>
+</div>
+</div>
+
+</body>
+</html>
