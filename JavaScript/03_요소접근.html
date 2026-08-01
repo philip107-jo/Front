@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .area{
+        color:pink;       
+        border:1px solid  teal;
+        min-height:60px;
+        padding:8px;
+        margin:8px 0;
+    
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM 요소에 접근하기</h1>
+    <h3>아이디로 접근 -getElemntById(아이디명)</h3>
+    <div class="area" id="area1"></div>
+    <button onclick="accessId()">아이디로접근</button>
+    <script>
+        function accessId(){
+            const area1=document.getElementById("area1");
+            area1.textContent="아이디로 정상접근";
+            area1.style.backgroundColor="yellow";
+        }
+    </script>
+    <h3>태그명으로 접근 -getElementsByTagName(태그명)</h3>
+    <ul>
+        <li>li 태그내용</li>
+        <li>li 태그내용</li>
+        <li>li 태그내용</li>
+    </ul>
+    <button onclick="accessTag()">태그로 접근</button>
+    <script>
+        function accessTag(){
+            const liList=document.getElementsByTagName("li");
+            console.log('li요소개수: ${liList.length}');
+            for(let i=0; i<liList.length;i ++){
+                liList[i].textContent=i+"번쨰 li";
+                console.log(liList[i].textContent);
+            }
+        }
+    </script>
+    <h3>
+        CSS 선택자로 접슨
+        -querySelector / querySelectorAll
+    </h3>
+    <div id="area2">점심메뉴:냉모밀</div>
+    <p class="item">아이템 A</p>
+    <p class="item">아이템 B</p>
+    <p class="item">아이템 C</p>
+    <button onclick="accessSelector()">선택자로 접근</button>
+    <script>
+    function accessSelector(){
+        const one=document.querySelector("#area2");
+        const all=document.querySelectorAll(".item");
+        console.log(one);
+        console.log(all);
+        one.style.fontWeight="bold";
+
+        }
+    </script>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+</body>
+</html>

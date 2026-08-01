@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .area{
+        border:1px solid  teal;
+        min-height:60px;
+        padding:8px;
+        margin:8px 0;
+    }
+
+</style>
+<body>
+    <h2>자바스크립트 기본객체</h2>
+    <ul>
+        <li>window : 브라우저 창마다 생성되는 최상위 객체(window.함수 사용시 window. 생략가능)</li>
+        <li>document : window.document /현재 브라우저에 표시된 DOM을 관리하는 객체</li>
+    </ul>
+    <hr>
+    <h1>데이터 입출력</h1>
+    <h2>데이터 출력메소드</h2>
+    <p>
+        출력방식: alert / console.log/document.write
+    </p>
+    <button onclick="outputTest()">문서에 출력하기</button>
+    <script>
+        function outputTest(){
+            document.write("<h1>점심메뉴 : 텐동</h1>")
+        }
+    </script>
+
+    <h3>특정 DOM요소에 데이터 출력</h3>
+    <p>
+        출력방식 : innerHTML / innerText / textContent
+    </p>
+    <div id="area1" class="area"> 기존내용</div>
+    <button onclick="innerHTMLTest()">innerHTML 사용</button>
+    <button onclick="innerTextTest()">innerText 사용</button>
+    <button onclick="textContentTest()">textContent 사용</button>
+    <script>
+        function innerHTMLTest(){
+            const area1=document.getElementById("area1");
+            area1.innerHTML="<h3>내용변경!</h3>";
+            console.log(area1.innerText);
+             console.log(area1.textContent);
+        }
+        
+        function innerTextTest(){
+            const area1=document.getElementById("area1");
+            area1.innerText="<h3> 내용변경!</h3>";
+              console.log(area1.innerText);
+        }
+        function textContentTest(){
+            const area1=document.getElementById("area1");
+            area1.textContent="<h3> 내용변경###</h3>";
+            console.log(area1.textContent);
+        }
+    </script>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
